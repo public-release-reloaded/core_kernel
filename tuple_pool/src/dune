@@ -2,5 +2,6 @@
  (name tuple_pool)
  (public_name core_kernel.tuple_pool)
  (libraries core)
+ (flags (:standard -w -67))
  (preprocess
   (pps ppx_jane -compare-require-explicit-locality)))

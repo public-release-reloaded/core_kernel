@@ -2,5 +2,6 @@
  (name flags)
  (public_name core_kernel.flags)
  (libraries core)
+ (flags (:standard -w -67))
  (preprocess
   (pps ppx_jane)))
