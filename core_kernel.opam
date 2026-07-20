@@ -12,20 +12,20 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "base"
-  "bin_prot"
-  "core"
-  "int_repr"
-  "parsexp"
-  "ppx_jane"
-  "ppx_optcomp"
-  "ppx_sexp_conv"
-  "ppx_stable_witness"
-  "sexplib"
-  "univ_map"
-  "uopt"
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "bin_prot" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "int_repr" {>= "v0.18~" & < "v0.19~"}
+  "parsexp" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "ppx_optcomp" {>= "v0.18~" & < "v0.19~"}
+  "ppx_sexp_conv" {>= "v0.18~" & < "v0.19~"}
+  "ppx_stable_witness" {>= "v0.18~" & < "v0.19~"}
+  "sexplib" {>= "v0.18~" & < "v0.19~"}
+  "univ_map" {>= "v0.18~" & < "v0.19~"}
+  "uopt" {>= "v0.18~" & < "v0.19~"}
   "base-threads"
-  "dune"               {>= "3.17.0"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Industrial strength alternative to OCaml's standard library"
